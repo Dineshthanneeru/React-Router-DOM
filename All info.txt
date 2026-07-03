@@ -1,0 +1,32 @@
+1) We need to install 'npm i react-router-dom' to use the router dom.
+
+2) navbar is wriiten always in b/w the browserrouter and the routes .
+ -> footer is wriiten always in b/w the routers and the browserrouter.
+
+3)  router dom is basically the navbars in which we see different components like home,
+about,contact us,ets when we click on that it will go to the different url.
+syntax:- <router path="/about" element={<about/>}/>.
+
+4) <Link> component (React Router)
+This is specific to React (especially when using React Router).
+
+Used for client-side navigation without full page reloads.
+
+Syntax:
+
+import { Link } from 'react-router-dom';
+
+<Link to="/about">About</Link>
+
+5) instead of using <a> tag we use <link> because to not reload the page.
+
+6)dynamic router we have to import {useParams} from react router dom 
+in Singledata folder: const{datakey}=useParams();
+                      <h1>Single Data{datakey}</h1>
+
+in app.jsx: <Route path='/single/:datakey' element={<SingleData/>}/>
+
+7)when we click on the logout button on the navbar it should go to the home page. we import {useNavigate}
+from react router dom.
+syntax: const Navigate = useNavigate();
+        Navigate("/"); // path of the home page.
